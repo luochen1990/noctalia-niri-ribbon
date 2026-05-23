@@ -1,0 +1,11 @@
+{
+  "id": "niri-ribbon",
+  "name": "Niri Ribbon",
+  "version": "1.0.0",
+  "description": "Tracks off-screen windows in niri ribbon",
+  "author": "J Pablo Puerta <ews@folksonomy.com>",
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml"
+  }
+}
